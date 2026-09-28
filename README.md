@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kabochi James</h1>
-<h3 align="center">A self-driven fullstack developer from Kenya</h3>
+<h3 align="center">A senior software developer from Kenya</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bochiedev&label=Profile%20views&color=0e75b6&style=flat" alt="bochiedev" /> </p>
 
